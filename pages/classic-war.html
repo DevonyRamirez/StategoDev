@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stratego | Campo de Batalla</title>
+    <link rel="stylesheet" href="../styles/classic-war.css">
+    <link rel="icon" type="image/png" href="../images/icon.png">
+</head>
+<body>
+    <div id="game-layout">
+        <section id="left-panel">
+            <h1>STRATEGO</h1>
+            <h2 id="score">Puntaje: </h2>
+            <h3 id="turn-indicator">Turno de: </h3>
+            <h4 id="chat-global"> Chat privado</h4>
+            <button id="abandon-game">Abandonar Partida</button>
+        </section>
+
+        
+        <section id="center-panel">
+            <div id="board"></div>
+        </section>
+
+        <section id="right-panel">
+            <h1>Inventario</h1>
+            <p>Arrastra y suelta las piezas en el tablero</p>
+            <div id="inventory">
+                <div class="piece-container">
+                    <p class="piece-name">Mariscal</p>
+                    <img src="../images/piezas/marshal.png" alt="Marshal" class="piece" draggable="true">
+                    <span class="piece-count">1</span>
+                </div>
+                <div class="piece-container">
+                    <p class="piece-name">General</p>
+                    <img src="../images/piezas/general.png" alt="General" class="piece" draggable="true">
+                    <span class="piece-count">1</span>
+                </div>
+                <div class="piece-container">
+                    <p class="piece-name">Coronel</p>
+                    <img src="../images/piezas/colonel.png" alt="Colonel" class="piece" draggable="true">
+                    <span class="piece-count">2</span>
+                </div>
+                <div class="piece-container">
+                    <p class="piece-name">Mayor</p>
+                    <img src="../images/piezas/major.png" alt="Major" class="piece" draggable="true">
+                    <span class="piece-count">3</span>
+                </div>
+                <div class="piece-container">
+                    <p class="piece-name">Capitán</p>
+                    <img src="../images/piezas/captain.png" alt="Captain" class="piece" draggable="true">
+                    <span class="piece-count">4</span>
+                </div>
+                <div class="piece-container">
+                    <p class="piece-name">Teniente</p>
+                    <img src="../images/piezas/lieutenant.png" alt="Lieutenant" class="piece" draggable="true">
+                    <span class="piece-count">4</span>
+                </div>
+                <div class="piece-container">
+                    <p class="piece-name">Sargento</p>
+                    <img src="../images/piezas/sergeant.png" alt="Sergeant" class="piece" draggable="true">
+                    <span class="piece-count">4</span>
+                </div>
+                <div class="piece-container">
+                    <p class="piece-name">Minero</p>
+                    <img src="../images/piezas/miner.png" alt="Miner" class="piece" draggable="true">
+                    <span class="piece-count">5</span>
+                </div>
+                <div class="piece-container">
+                    <p class="piece-name">Explorador</p>
+                    <img src="../images/piezas/scout.png" alt="Scout" class="piece" draggable="true">
+                    <span class="piece-count">8</span>
+                </div>
+                <div class="piece-container">
+                    <p class="piece-name">Espía</p>
+                    <img src="../images/piezas/spy.png" alt="Spy" class="piece" draggable="true">
+                    <span class="piece-count">1</span>
+                </div>
+                <div class="piece-container">
+                    <p class="piece-name">Bomba</p>
+                    <img src="../images/piezas/bomb.png" alt="Bomb" class="piece" draggable="true">
+                    <span class="piece-count">6</span>
+                </div>
+                <div class="piece-container">
+                    <p class="piece-name">Bandera</p>
+                    <img src="../images/piezas/flag.png" alt="Flag" class="piece" draggable="true">
+                    <span class="piece-count">1</span>
+                </div>
+            </div>
+        <button id="random-deploy"><img src='../images/box.png' alt='Desplegar Aleatoriamente'></button>
+        </section>
+    </div>
+    </section>
+
+    <script src="../scripts/classic-war.js"></script>
+</body>
+</html>

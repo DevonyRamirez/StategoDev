@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fondamento:ital@0;1&family=Onest:wght@100..900&display=swap');
+
+
+body {
+    font-family: 'Fondamento', cursive;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    overflow: hidden;
+    background-image: url(../images/background.png); 
+}
+
+#game-layout {
+    margin: 10px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+#left-panel, #right-panel {
+    width: 500px;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    top: 60px;
+    background-image: url(../images/panel.png);
+    background-size: cover;
+    background-position: center;
+    margin-top: 10px;
+}
+
+
+
+#abandon-game {
+    font-family: 'Fondamento', cursive;
+    padding: 10px 20px;
+    background: #583223;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+h1{
+    color: #532f21;
+    margin: 0;
+}
+#abandon-game:hover {
+    background: #750606;
+}
+
+
+/* El Tablero */
+#board {
+    width: 800px;
+    height: 800px;
+    display: grid;
+    grid-template-columns: repeat(10, 80px);
+    grid-template-rows: repeat(10, 80px);
+    border: 0px solid #000000;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../images/zone.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.cell {
+    background-color: rgba(121, 101, 65, 0);
+    width: 80px;
+    height: 80px;
+    border: white 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-sizing: border-box;
+    border-color: #faf4f4ad;
+}
+
+.cell.drag-over {
+    background-color: rgba(255, 255, 255, 0.129);
+    border: 2px dashed #ffffff45;
+}
+
+/* Lagos (Zonas prohibidas) */
+.lake {
+    cursor: not-allowed;
+}
+
+/* Zonas de Despliegue (Visualización suave) */
+.deploy-zone-a { background-color: rgba(152, 59, 59, 0.347); }
+.deploy-zone-b { background-color: rgba(54, 94, 63, 0.603); }
+
+
+/* Piezas */
+.piece {
+    width: 80px;
+    height: 80px;
+    border-radius: 4px;
+}
+
+#inventory {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(4, 80px);
+    gap: 30px;
+}
+
+.piece-container {
+    width: 80px;
+    height: 100px;
+    position: relative;
+    border-radius: 3px;
+    background-color: #583223;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#inventory img {
+    width: 80px;
+    height: 80px;
+    justify-content:end;
+    align-items: end;
+
+}
+
+.piece-count {
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    border-radius: 50%;
+    background: #e7af3b;
+    color: #583223;
+    font-size: 12px;
+    min-width: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#random-deploy {
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100px;
+    height: 50px;
+    background-color: #583223;
+    box-shadow: #e7af3b 0px 0px 10px 0px;
+    justify-items: center;
+    align-items: center;
+    position: absolute;
+    bottom: 115px;
+
+}
+
+#random-deploy:active {
+    background-color: #750606;
+    box-shadow: #e7af3b 0px 0px 20px 0px;
+}
+
+#random-deploy:hover {
+    background-color: #ffffff3b;
+}
+
+#random-deploy img {
+    width: 40px;
+    height: 40px;
+}
+
+.piece-name {
+    position: absolute;
+    top: -10px;
+    width: 100%;
+    font-size: 12px;
+    color: #ffffff;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px #000000;
+}
+
+
